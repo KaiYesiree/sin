@@ -1,0 +1,187 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Voz Ativa - Petições Locais</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #004a7c;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: -30px auto 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .titulo-seccao {
+            color: #004a7c;
+            font-size: 1.5em;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .cartao-peticao {
+            margin-bottom: 45px;
+        }
+
+        .imagem-destaque {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.75em;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .estado-discussao { background-color: #e6f4ea; color: #1e7e34; }
+        .estado-quase { background-color: #fff4e5; color: #c87000; }
+
+        .titulo-peticao {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin: 5px 0 10px;
+        }
+
+        .texto-peticao {
+            font-size: 0.95em;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .barra-fundo {
+            background-color: #eaeff2;
+            height: 10px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+            overflow: hidden;
+        }
+
+        .barra-preenchida {
+            height: 100%;
+        }
+
+        .cor-azul { width: 52%; background-color: #004a7c; }
+        .cor-acastanhada { width: 67%; background-color: #8b3a1e; }
+
+        .metas {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        .zona-boas-praticas {
+            background-color: #d9e2ec;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 50px;
+        }
+
+        .zona-boas-praticas h3 {
+            margin-top: 0;
+            font-size: 1.1em;
+            color: #102a43;
+        }
+
+        .lista-regras {
+            padding-left: 20px;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+
+        .lista-regras li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Voz Ativa: Petições Locais</h1>
+        <p>A tua plataforma para transformar ideias em ações na tua comunidade.</p>
+    </header>
+
+    <div class="container">
+        <div class="titulo-seccao">Petições em Destaque</div>
+
+        <div class="cartao-peticao">
+            <img src="https://i0.wp.com/amensagem.pt/wp-content/uploads/2023/09/Rede-estruturante-ciclovias-Lisboa-1.png?resize=780%2C437&ssl=1" alt="Ciclovia urbana" class="imagem-destaque">
+            <span class="etiqueta estado-discussao">Em Discussão</span>
+            <div class="titulo-peticao">Implementação de Ciclovias na Avenida Principal</div>
+            <p class="texto-peticao">Esta petição visa a criação de uma via segura para ciclistas, ligando o centro da cidade às zonas escolares, promovendo a mobilidade sustentável.</p>
+            
+            <div class="barra-fundo">
+                <div class="barra-preenchida cor-azul"></div>
+            </div>
+            <div class="metas">
+                <span>5,193 assinaturas</span>
+                <span>Meta: 10,000</span>
+            </div>
+        </div>
+
+        <div class="cartao-peticao">
+            <img src="https://www.algarveprimeiro.com/files/resizes/noticias/730X450/img_6908d1752cfc4.jpg" alt="Manutenção de estradas" class="imagem-destaque">
+            <span class="etiqueta estado-quase">Faltam poucas assinaturas</span>
+            <div class="titulo-peticao">Transparência nos Contratos de Manutenção Urbana</div>
+            <p class="texto-peticao">Exigimos a publicação trimestral de todos os gastos relacionados com a limpeza e manutenção de vias públicas para maior escrutínio público.</p>
+            
+            <div class="barra-fundo">
+                <div class="barra-preenchida cor-acastanhada"></div>
+            </div>
+            <div class="metas">
+                <span>6,676 assinaturas</span>
+                <span>Meta: 10,000</span>
+            </div>
+        </div>
+
+        <div class="zona-boas-praticas">
+            <h3>Boas Práticas de Cidadania Digital</h3>
+            <ul class="lista-regras">
+                <li><strong>Veracidade:</strong> Garante que a tua petição é baseada em factos verificáveis e dados concretos.</li>
+                <li><strong>Educação:</strong> Utiliza uma linguagem respeitosa; o discurso de ódio ou insultos invalidam a tua causa.</li>
+                <li><strong>Identidade:</strong> Para que uma petição tenha valor legal em Portugal, deves estar preparado para validar a tua identidade via Cartão de Cidadão ou Chave Móvel Digital.</li>
+            </ul>
+        </div>
+    </div>
+	<ul>
+		<h3>	<li><a href="C:\Users\Utilizador\Documents\SIN\Projeto de SIN\Boas praticas de cidadania digital e transparencia.html">Cidadania Digital <<< 3º website </a> </li> <h3>
+</ul>
+
+</body>
+</html>
